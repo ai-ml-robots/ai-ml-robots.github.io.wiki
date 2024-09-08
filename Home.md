@@ -4,7 +4,7 @@
 
 ### Is this group only for people interested in hardware and robotics ?
 
-Not at all.  This group also focuses on A.I / Machine Learning software that is generally useful, beyond use in robotics.
+Not at all.  This group also focuses on A.I / Machine Learning software that is generally useful ... not just in robotics.
 
 ### Is this group only for experts ?
 
